@@ -1,5 +1,5 @@
 	---------------------------------------------------------
-	*** *** *** Imoen Romance Mod 4.1.0 *** *** ***
+	*** *** *** Imoen Romance Mod 4.1.3 *** *** ***
 	---------------------------------------------------------
 
 --------------------------------------------------------------------------
@@ -115,6 +115,12 @@ ImoenRomanceActive: 1=Romancing, 2=Success, 3=Failed romance and Imoen is angry,
 Yes, however the older version that is compatible with this version is anything from 2.x, NOT 1.2 (which
 was an old discontinued Mod of Lord Mirrabo).
 
+8. Is there a guide?
+Included are 3 textfiles to help players
+romance_guide.txt: Guide for specifically finishing the romance
+soa_event_list.txt: full list of all events in the mod for SOA
+tob_event_list.txt: full list of all events in the mod for TOB
+
 ----------------------------------------------------------
 
 
@@ -162,10 +168,25 @@ Also all the 'ridiculous crazy' dialogue, that tended to break immersion, has be
 TOB content has been done
 
 
-
 ----------------------------------------------------------
 
 5.  V E R S I O N      N O T E S :
+
+---------------------
+This version is: 4.1.3
+---------------------
+Added Chinese translation with thanks to zrw19880124 on the Beamdog forums
+
+---------------------
+This version is: 4.1.2
+---------------------
+Fixed saradush tavern scene not firing if you started romance from TOB and skipped SOA
+
+---------------------
+This version is: 4.1.1
+---------------------
+Fix one grammar sentence
+Include guides to mod
 
 ---------------------
 This version is: 4.1.0

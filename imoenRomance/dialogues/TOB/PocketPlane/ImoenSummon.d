@@ -15,8 +15,8 @@ CHAIN IMOEN25A Summon1
 	= @2
 	== AERIE25J IF ~OR(2) GlobalGT("MRAerImFriend","GLOBAL",5) Global("IRTAerImFriend","GLOBAL",1) InParty("Aerie")~ THEN @3
 	== IMOEN25A IF ~OR(2) GlobalGT("MRAerImFriend","GLOBAL",5) Global("IRTAerImFriend","GLOBAL",1) InParty("Aerie")~ THEN @4
-END
-    +~Global("ImoenRomanceActive","GLOBAL",0)~+ @5 DO ~SetGlobal("ImoenRomanceActive","GLOBAL",2) SetGlobal("IRTLoveMeter","GLOBAL",5)~ GOTO Summon6
+END //below is for people to have romance start if they immediately start TOB without going thru SOA
+    +~Global("ImoenRomanceActive","GLOBAL",0)~+ @5 DO ~SetGlobal("ImoenRomanceActive","GLOBAL",2) SetGlobal("HaveNotHadAnyImoenDreams","GLOBAL",1) SetGlobal("IRTLoveMeter","GLOBAL",5)~ GOTO Summon6
 	++ @6 DO ~SetGlobal("ImoenRomanceActive","GLOBAL",4)~ GOTO Summon7
 	+ ~Global("ImoenRomanceActive","GLOBAL",2)~ + @5 DO ~ SetGlobal("IRTLoveMeter","GLOBAL",5)~ GOTO Summon6
 	++ @7 GOTO Summon3anew
